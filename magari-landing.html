@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MAGARI — La comunicación correcta cambia negocios</title>
+<meta name="description" content="MAGARI es una agencia de publicidad y comunicación especializada en la comercialización estratégica de espacios publicitarios y la planificación de campañas multimedia. Estrategia, alcance y resultados medibles.">
+<meta property="og:title" content="MAGARI — La comunicación correcta cambia negocios">
+<meta property="og:description" content="No compramos espacios. Construimos influencia. Comercialización estratégica de espacios publicitarios y planificación de medios para marcas que necesitan resultados.">
+<meta property="og:type" content="website">
+<meta name="keywords" content="agencia de publicidad, planificación de medios, comercialización de espacios publicitarios, comunicación estratégica, compra de medios Argentina">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "AdvertisingAgency",
+  "name": "MAGARI",
+  "description": "Agencia de publicidad y comunicación especializada en la comercialización estratégica de espacios publicitarios televisivos y multimedia.",
+  "email": "magari.comunicacion.sr@gmail.com",
+  "telephone": "+541144181175",
+  "areaServed": "Argentina"
+}
+</script>
+<style>
+  :root{
+    --beige: #F2ECE2;
+    --beige-2: #EAE2D4;
+    --rosa: #C8917D;
+    --bordo: #76202C;
+    --bordo-deep: #5A1620;
+    --olive: #756B4A;
+    --gris: #8A8174;
+    --negro: #18130F;
+    --crema-texto: #F7F3EA;
+
+    --serif: 'Fraunces', serif;
+    --sans: 'Inter', sans-serif;
+
+    --maxw: 1320px;
+    --pad: clamp(1.25rem, 4vw, 4rem);
+  }
+
+  *{box-sizing:border-box; margin:0; padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    background:var(--beige);
+    color:var(--negro);
+    font-family:var(--sans);
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto;}
+    *{animation-duration:0.001ms !important; transition-duration:0.001ms !important;}
+  }
+
+  a{color:inherit; text-decoration:none;}
+  img{max-width:100%; display:block;}
+  .wrap{max-width:var(--maxw); margin:0 auto; padding-left:var(--pad); padding-right:var(--pad);}
+  .eyebrow{
+    font-family:var(--sans); font-size:0.72rem; letter-spacing:0.22em; text-transform:uppercase;
+    color:var(--bordo); font-weight:600; display:flex; align-items:center; gap:0.6em;
+  }
+  .eyebrow::before{content:''; width:28px; height:1px; background:var(--bordo);}
+  ::selection{background:var(--bordo); color:var(--crema-texto);}
+
+  /* ---------- reveal ---------- */
+  .reveal{opacity:0; transform:translateY(28px); transition:opacity .9s cubic-bezier(.16,.8,.3,1), transform .9s cubic-bezier(.16,.8,.3,1);}
+  .reveal.in{opacity:1; transform:translateY(0);}
+  .reveal-stagger > *{transition-delay:calc(var(--i,0) * 90ms);}
+
+  /* ---------- nav ---------- */
+  .nav{
+    position:fixed; top:0; left:0; right:0; z-index:100;
+    display:flex; align-items:center; justify-content:space-between;
+    padding:1.4rem var(--pad);
+    mix-blend-mode:difference;
+    color:var(--crema-texto);
+  }
+  .nav .logo{font-family:var(--serif); font-size:1.3rem; letter-spacing:0.04em; font-weight:500;}
+  .nav .cta{
+    font-size:0.78rem; letter-spacing:0.08em; text-transform:uppercase; font-weight:600;
+    border:1px solid currentColor; padding:0.6rem 1.3rem; border-radius:100px;
+  }
+
+  /* ---------- hero ---------- */
+  .hero{
+    min-height:100svh; position:relative; display:flex; flex-direction:column; justify-content:flex-end;
+    background:var(--negro); color:var(--crema-texto); overflow:hidden;
+    padding-top:6rem;
+  }
+  .hero-grid{
+    position:absolute; inset:0; display:flex; opacity:0.9;
+  }
+  .hero-grid span{flex:1; height:100%; border-right:1px solid rgba(247,243,234,0.06);}
+  .hero-bar{
+    position:absolute; left:0; right:0; height:2px; background:linear-gradient(90deg, transparent, var(--rosa), var(--bordo), transparent);
+    animation:scanline 9s linear infinite;
+    opacity:0.7;
+  }
+  @keyframes scanline{
+    0%{top:8%;} 50%{top:78%;} 100%{top:8%;}
+  }
+  .hero-inner{position:relative; z-index:2; padding:0 var(--pad) 4.5rem;}
+  .hero-tag{
+    font-size:0.74rem; letter-spacing:0.25em; text-transform:uppercase; color:var(--rosa);
+    margin-bottom:1.6rem; opacity:0; animation:fadeUp 1s ease forwards 0.2s;
+  }
+  .hero h1{
+    font-family:var(--serif); font-weight:500; line-height:0.98;
+    font-size:clamp(2.6rem, 7.4vw, 6.6rem);
+    letter-spacing:-0.01em;
+    max-width:17ch;
+    opacity:0; animation:fadeUp 1.1s cubic-bezier(.16,.8,.3,1) forwards 0.4s;
+  }
+  .hero h1 em{font-style:italic; color:var(--rosa); font-weight:400;}
+  .hero-sub-row{
+    display:flex; gap:3rem; flex-wrap:wrap; align-items:flex-end; justify-content:space-between;
+    margin-top:2.6rem; padding-top:2.2rem; border-top:1px solid rgba(247,243,234,0.18);
+    opacity:0; animation:fadeUp 1.1s ease forwards 0.7s;
+  }
+  .hero-sub{max-width:34ch; font-size:1.02rem; line-height:1.55; color:rgba(247,243,234,0.78); font-weight:300;}
+  .hero-ctas{display:flex; gap:1rem; flex-wrap:wrap;}
+  @keyframes fadeUp{from{opacity:0; transform:translateY(22px);} to{opacity:1; transform:translateY(0);}}
+
+  .btn{
+    display:inline-flex; align-items:center; gap:0.6rem;
+    font-size:0.84rem; letter-spacing:0.05em; font-weight:600;
+    padding:1rem 1.9rem; border-radius:100px; white-space:nowrap;
+    transition:transform .35s cubic-bezier(.16,.8,.3,1), background .35s, color .35s, border-color .35s;
+  }
+  .btn-primary{background:var(--rosa); color:var(--negro);}
+  .btn-primary:hover{background:var(--crema-texto); transform:translateY(-2px);}
+  .btn-ghost{border:1px solid rgba(247,243,234,0.4); color:var(--crema-texto);}
+  .btn-ghost:hover{border-color:var(--crema-texto); transform:translateY(-2px);}
+  .btn-dark{background:var(--bordo); color:var(--crema-texto);}
+  .btn-dark:hover{background:var(--bordo-deep); transform:translateY(-2px);}
+  .btn-arrow{transition:transform .35s;}
+  .btn:hover .btn-arrow{transform:translateX(4px);}
+
+  /* ---------- section spacing ---------- */
+  section{padding:clamp(5rem,10vw,9rem) 0;}
+  .section-head{display:flex; justify-content:space-between; align-items:flex-end; gap:2rem; margin-bottom:3.5rem; flex-wrap:wrap;}
+  h2.big{
+    font-family:var(--serif); font-weight:500; line-height:1.02;
+    font-size:clamp(2.1rem,4.6vw,3.6rem); letter-spacing:-0.01em; max-width:16ch;
+  }
+  h2.big em{font-style:italic; color:var(--bordo); font-weight:400;}
+
+  /* ---------- quienes somos ---------- */
+  .quienes{background:var(--beige);}
+  .quienes-grid{display:grid; grid-template-columns:1fr; gap:2.5rem;}
+  @media(min-width:880px){.quienes-grid{grid-template-columns:0.95fr 1.3fr;}}
+  .quienes-lines p{
+    font-family:var(--serif); font-weight:400; font-size:clamp(1.4rem,2.6vw,2.05rem);
+    line-height:1.4; color:var(--negro);
+  }
+  .quienes-lines p + p{margin-top:1.4rem;}
+  .quienes-lines .accent{color:var(--bordo); font-style:italic;}
+  .quienes-meta{display:flex; flex-direction:column; gap:1.6rem; align-self:start;}
+  .meta-item{border-top:1px solid rgba(24,19,15,0.16); padding-top:1rem;}
+  .meta-item h4{font-size:0.78rem; text-transform:uppercase; letter-spacing:0.14em; color:var(--olive); font-weight:600; margin-bottom:0.5rem;}
+  .meta-item p{font-size:0.94rem; line-height:1.5; color:#4a443c; font-weight:300;}
+
+  /* ---------- servicios ---------- */
+  .servicios{background:var(--negro); color:var(--crema-texto);}
+  .servicios .eyebrow{color:var(--rosa);}
+  .servicios .eyebrow::before{background:var(--rosa);}
+  .servicios h2.big{color:var(--crema-texto);}
+  .servicios h2.big em{color:var(--rosa);}
+  .serv-list{border-top:1px solid rgba(247,243,234,0.18);}
+  .serv-item{
+    display:grid; grid-template-columns:60px 1fr; gap:1.5rem; align-items:start;
+    padding:2.2rem 0; border-bottom:1px solid rgba(247,243,234,0.18);
+    transition:padding-left .45s cubic-bezier(.16,.8,.3,1);
+    cursor:default;
+  }
+  .serv-item:hover{padding-left:1rem;}
+  .serv-num{font-family:var(--serif); font-style:italic; color:var(--rosa); font-size:1.1rem; padding-top:0.3rem;}
+  .serv-item h3{
+    font-family:var(--serif); font-weight:500; font-size:clamp(1.35rem,2.6vw,2rem); margin-bottom:0.6rem;
+    transition:color .35s;
+  }
+  .serv-item:hover h3{color:var(--rosa);}
+  .serv-item p{font-weight:300; color:rgba(247,243,234,0.7); max-width:54ch; line-height:1.6; font-size:0.98rem;}
+
+  /* ---------- por que magari ---------- */
+  .porque{background:var(--beige-2);}
+  .porque-grid{display:grid; grid-template-columns:1fr; gap:1.2rem;}
+  @media(min-width:700px){.porque-grid{grid-template-columns:repeat(2,1fr);}}
+  @media(min-width:1100px){.porque-grid{grid-template-columns:repeat(12,1fr);}}
+  .porque-card{
+    background:var(--beige); border:1px solid rgba(24,19,15,0.1); border-radius:18px;
+    padding:2.4rem 2rem; display:flex; flex-direction:column; justify-content:space-between; min-height:230px;
+    transition:transform .4s cubic-bezier(.16,.8,.3,1), box-shadow .4s, border-color .4s;
+  }
+  .porque-card:hover{transform:translateY(-6px); box-shadow:0 24px 50px -28px rgba(24,19,15,0.35); border-color:rgba(118,32,44,0.3);}
+  .porque-card .pq-mark{font-family:var(--serif); font-style:italic; font-size:2rem; color:var(--rosa);}
+  .porque-card h3{font-family:var(--serif); font-size:1.3rem; font-weight:500; margin-top:1.6rem; margin-bottom:0.6rem;}
+  .porque-card p{font-size:0.92rem; line-height:1.55; color:#564f44; font-weight:300;}
+  @media(min-width:1100px){
+    .porque-card:nth-child(1){grid-column:span 5;}
+    .porque-card:nth-child(2){grid-column:span 7;}
+    .porque-card:nth-child(3){grid-column:span 7;}
+    .porque-card:nth-child(4){grid-column:span 5;}
+    .porque-card:nth-child(5){grid-column:span 12; flex-direction:row; align-items:center; gap:2rem;}
+    .porque-card:nth-child(5) .pq-mark{margin-top:0;}
+    .porque-card:nth-child(5) > div:last-child{flex:1;}
+  }
+
+  /* ---------- proceso ---------- */
+  .proceso{background:var(--negro); color:var(--crema-texto);}
+  .proceso .eyebrow{color:var(--rosa);}
+  .proceso .eyebrow::before{background:var(--rosa);}
+  .proceso h2.big{color:var(--crema-texto);}
+  .proceso h2.big em{color:var(--rosa);}
+  .timeline{position:relative; margin-top:1rem;}
+  .tl-row{
+    display:grid; grid-template-columns:56px 1fr; gap:1.6rem; position:relative; padding:1.6rem 0;
+  }
+  .tl-line{
+    position:absolute; left:27px; top:0; bottom:0; width:1px; background:rgba(247,243,234,0.18);
+  }
+  .tl-dot{
+    width:10px; height:10px; border-radius:50%; background:var(--rosa); position:relative; z-index:2;
+    margin-top:0.45rem; margin-left:23px;
+    box-shadow:0 0 0 6px rgba(200,145,125,0.12);
+  }
+  .tl-content h3{font-family:var(--serif); font-size:clamp(1.25rem,2.4vw,1.7rem); font-weight:500;}
+  .tl-content p{font-size:0.92rem; color:rgba(247,243,234,0.62); font-weight:300; margin-top:0.4rem; max-width:56ch;}
+
+  /* ---------- clientes ---------- */
+  .clientes{background:var(--beige);}
+  .logos{
+    display:grid; grid-template-columns:repeat(2,1fr); border-top:1px solid rgba(24,19,15,0.15); border-left:1px solid rgba(24,19,15,0.15);
+  }
+  @media(min-width:640px){.logos{grid-template-columns:repeat(3,1fr);}}
+  @media(min-width:980px){.logos{grid-template-columns:repeat(4,1fr);}}
+  .logo-cell{
+    border-right:1px solid rgba(24,19,15,0.15); border-bottom:1px solid rgba(24,19,15,0.15);
+    display:flex; align-items:center; justify-content:center; padding:2.2rem 1rem; min-height:110px;
+    font-family:var(--serif); font-weight:600; font-size:1.05rem; text-align:center; letter-spacing:0.01em;
+    color:var(--negro); opacity:0.55; transition:opacity .4s, color .4s;
+  }
+  .logo-cell:hover{opacity:1; color:var(--bordo);}
+
+  /* ---------- resultados ---------- */
+  .resultados{background:var(--bordo); color:var(--crema-texto);}
+  .resultados .eyebrow{color:var(--rosa);}
+  .resultados .eyebrow::before{background:var(--rosa);}
+  .resultados h2.big{color:var(--crema-texto);}
+  .stats{display:grid; grid-template-columns:1fr; gap:0; border-top:1px solid rgba(247,243,234,0.25);}
+  @media(min-width:760px){.stats{grid-template-columns:repeat(4,1fr);}}
+  .stat{
+    padding:2.4rem 1.4rem 0.6rem; border-bottom:1px solid rgba(247,243,234,0.25);
+  }
+  @media(min-width:760px){.stat{border-right:1px solid rgba(247,243,234,0.25);} .stat:last-child{border-right:none;}}
+  .stat .num{font-family:var(--serif); font-size:clamp(2.6rem,5vw,4rem); font-weight:500; line-height:1;}
+  .stat .label{font-size:0.78rem; letter-spacing:0.08em; text-transform:uppercase; margin-top:0.7rem; color:rgba(247,243,234,0.75); font-weight:600;}
+  .stat .placeholder-flag{font-size:0.7rem; color:rgba(247,243,234,0.5); margin-top:0.3rem; font-style:italic;}
+
+  /* ---------- frases ---------- */
+  .frases{background:var(--negro); color:var(--crema-texto);}
+  .frase{
+    border-bottom:1px solid rgba(247,243,234,0.15); padding:3rem 0;
+  }
+  .frase:first-child{border-top:1px solid rgba(247,243,234,0.15);}
+  .frase p{
+    font-family:var(--serif); font-style:italic; font-weight:400;
+    font-size:clamp(1.5rem,3.6vw,2.7rem); line-height:1.25; max-width:22ch;
+  }
+  .frase span{display:block; font-style:normal; font-family:var(--sans); font-size:0.74rem; letter-spacing:0.18em; text-transform:uppercase; color:var(--rosa); margin-top:1.2rem; font-weight:600;}
+
+  /* ---------- cta final ---------- */
+  .cta-final{
+    background:var(--beige); text-align:left; position:relative; overflow:hidden;
+  }
+  .cta-final::before{
+    content:''; position:absolute; right:-10%; top:-30%; width:60%; height:160%;
+    background:radial-gradient(circle, rgba(118,32,44,0.08), transparent 70%);
+  }
+  .cta-final h2{
+    font-family:var(--serif); font-weight:500; line-height:1.0;
+    font-size:clamp(2.4rem,7vw,5.6rem); max-width:14ch; letter-spacing:-0.01em;
+  }
+  .cta-final h2 em{font-style:italic; color:var(--bordo); font-weight:400;}
+  .cta-final-row{display:flex; align-items:center; gap:1.8rem; flex-wrap:wrap; margin-top:2.6rem;}
+  .btn-huge{
+    background:var(--bordo); color:var(--crema-texto); padding:1.4rem 2.6rem; border-radius:100px;
+    font-size:1rem; letter-spacing:0.04em; font-weight:600;
+    transition:transform .4s cubic-bezier(.16,.8,.3,1), background .4s;
+  }
+  .btn-huge:hover{background:var(--negro); transform:translateY(-3px) scale(1.02);}
+
+  /* ---------- footer ---------- */
+  footer{background:var(--negro); color:rgba(247,243,234,0.7); padding:3.5rem 0 2.2rem;}
+  .foot-top{display:flex; justify-content:space-between; flex-wrap:wrap; gap:2.5rem; padding-bottom:2.5rem; border-bottom:1px solid rgba(247,243,234,0.15);}
+  .foot-logo{font-family:var(--serif); font-size:1.6rem; color:var(--crema-texto);}
+  .foot-cols{display:flex; gap:3.5rem; flex-wrap:wrap;}
+  .foot-col h5{font-size:0.7rem; letter-spacing:0.16em; text-transform:uppercase; color:var(--rosa); margin-bottom:0.9rem; font-weight:600;}
+  .foot-col a, .foot-col p{display:block; font-size:0.92rem; margin-bottom:0.5rem; font-weight:300;}
+  .foot-col a:hover{color:var(--crema-texto);}
+  .foot-bottom{display:flex; justify-content:space-between; flex-wrap:wrap; gap:1rem; padding-top:1.8rem; font-size:0.78rem; color:rgba(247,243,234,0.4);}
+
+  .skip-link{position:absolute; left:-999px; top:0; background:var(--bordo); color:var(--crema-texto); padding:0.8rem 1.2rem; z-index:999;}
+  .skip-link:focus{left:1rem; top:1rem;}
+  a:focus-visible, button:focus-visible{outline:2px solid var(--bordo); outline-offset:3px;}
+</style>
+</head>
+<body>
+<a href="#main" class="skip-link">Saltar al contenido</a>
+
+<nav class="nav">
+  <div class="logo">MAGARI</div>
+  <a class="cta" href="#contacto">Solicitar reunión</a>
+</nav>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero" aria-label="Presentación">
+    <div class="hero-grid" aria-hidden="true">
+      <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+    </div>
+    <div class="hero-bar" aria-hidden="true"></div>
+    <div class="hero-inner">
+      <p class="hero-tag">Comercialización estratégica de medios</p>
+      <h1>No compramos espacios.<br>Construimos <em>influencia.</em></h1>
+      <div class="hero-sub-row">
+        <p class="hero-sub">MAGARI gestiona y comercializa espacios publicitarios y diseña planes de comunicación globales para marcas que necesitan visibilidad con impacto real, no solo presencia.</p>
+        <div class="hero-ctas">
+          <a href="#contacto" class="btn btn-primary">Solicitar reunión <span class="btn-arrow">→</span></a>
+          <a href="#servicios" class="btn btn-ghost">Conocer nuestros servicios</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUIENES SOMOS -->
+  <section class="quienes" id="quienes">
+    <div class="wrap">
+      <div class="eyebrow reveal">Quiénes somos</div>
+      <div class="quienes-grid" style="margin-top:1.6rem;">
+        <div class="quienes-lines reveal">
+          <p>Llevamos más de una década negociando espacios, leyendo audiencias y construyendo <span class="accent">planes que convierten</span> inversión publicitaria en crecimiento real.</p>
+          <p>No vendemos minutos al aire. Diseñamos <span class="accent">estrategia</span> sobre cada espacio, cada alianza y cada negociación.</p>
+        </div>
+        <div class="quienes-meta reveal">
+          <div class="meta-item">
+            <h4>Experiencia</h4>
+            <p>Trabajamos con organismos públicos, empresas de consumo masivo y medios de primer nivel, gestionando cuentas de alta exigencia.</p>
+          </div>
+          <div class="meta-item">
+            <h4>Estrategia y planificación</h4>
+            <p>Cada campaña parte de un diagnóstico real: objetivo de negocio, audiencia y presupuesto antes que formato.</p>
+          </div>
+          <div class="meta-item">
+            <h4>Relaciones comerciales</h4>
+            <p>Una red propia de espacios y partners nos permite negociar condiciones que una agencia generalista no consigue.</p>
+          </div>
+          <div class="meta-item">
+            <h4>Visión integral</h4>
+            <p>Acompañamos de punta a punta: del diagnóstico a la optimización, con seguimiento constante sobre cada peso invertido.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICIOS -->
+  <section class="servicios" id="servicios">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow reveal">Nuestros servicios</div>
+          <h2 class="big reveal" style="margin-top:1rem;">Cuatro disciplinas, <em>una sola estrategia.</em></h2>
+        </div>
+      </div>
+      <div class="serv-list">
+        <div class="serv-item reveal">
+          <div class="serv-num">01</div>
+          <div><h3>Comercialización de espacios publicitarios televisivos</h3>
+          <p>Gestionamos y negociamos bloques comerciales en televisión, asegurando el espacio correcto para cada marca y cada audiencia.</p></div>
+        </div>
+        <div class="serv-item reveal">
+          <div class="serv-num">02</div>
+          <div><h3>Planificación y compra de medios</h3>
+          <p>Diseñamos planes de medios multimedia a medida, optimizando alcance, frecuencia e inversión según el objetivo de cada campaña.</p></div>
+        </div>
+        <div class="serv-item reveal">
+          <div class="serv-num">03</div>
+          <div><h3>Estrategias de comunicación</h3>
+          <p>Construimos planes de comunicación integrales que conectan objetivo de negocio, mensaje y canal en una sola hoja de ruta.</p></div>
+        </div>
+        <div class="serv-item reveal">
+          <div class="serv-num">04</div>
+          <div><h3>Gestión de alianzas comerciales</h3>
+          <p>Articulamos relaciones con medios, productoras y partners estratégicos para abrir oportunidades que no están en el mercado abierto.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- POR QUE MAGARI -->
+  <section class="porque" id="porque">
+    <div class="wrap">
+      <div class="eyebrow reveal">¿Por qué MAGARI?</div>
+      <h2 class="big reveal" style="margin-top:1rem; margin-bottom:3rem;">Rapidez, precisión y <em>seguimiento constante.</em></h2>
+      <div class="porque-grid">
+        <div class="porque-card reveal">
+          <span class="pq-mark">”</span>
+          <div><h3>Estrategia que convierte</h3>
+          <p>Diseñamos planes a medida, alineados a objetivos concretos de negocio, para generar visibilidad con impacto real.</p></div>
+        </div>
+        <div class="porque-card reveal">
+          <span class="pq-mark">”</span>
+          <div><h3>Máxima eficiencia de inversión</h3>
+          <p>Optimizamos cada peso invertido, priorizando performance, alcance y retorno medible en cada negociación.</p></div>
+        </div>
+        <div class="porque-card reveal">
+          <span class="pq-mark">”</span>
+          <div><h3>Ejecución dinámica y foco en resultados</h3>
+          <p>Gestionamos de punta a punta con rapidez y precisión, asegurando cumplimiento y adaptabilidad a cada escenario.</p></div>
+        </div>
+        <div class="porque-card reveal">
+          <span class="pq-mark">”</span>
+          <div><h3>Seguimiento constante</h3>
+          <p>Cada campaña se monitorea de principio a fin, con ajustes en tiempo real cuando el escenario lo pide.</p></div>
+        </div>
+        <div class="porque-card reveal">
+          <span class="pq-mark">”</span>
+          <div><h3>Acceso a alianzas estratégicas</h3>
+          <p>Una red articulada de espacios publicitarios y partners nos permite ofrecer oportunidades diferenciales, ubicaciones de alto valor y condiciones de negociación que pocas agencias pueden igualar.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESO -->
+  <section class="proceso" id="proceso">
+    <div class="wrap">
+      <div class="eyebrow reveal">Proceso de trabajo</div>
+      <h2 class="big reveal" style="margin-top:1rem; margin-bottom:2.5rem;">El recorrido de <em>cada campaña.</em></h2>
+      <div class="timeline">
+        <div class="tl-line" aria-hidden="true"></div>
+        <div class="tl-row reveal"><div class="tl-dot"></div><div class="tl-content"><h3>Diagnóstico</h3><p>Entendemos el objetivo de negocio, la audiencia y el contexto antes de proponer un solo espacio.</p></div></div>
+        <div class="tl-row reveal"><div class="tl-dot"></div><div class="tl-content"><h3>Estrategia</h3><p>Definimos el enfoque: qué decir, a quién y a través de qué canales.</p></div></div>
+        <div class="tl-row reveal"><div class="tl-dot"></div><div class="tl-content"><h3>Planificación</h3><p>Diseñamos el plan de medios: formatos, frecuencias y presupuesto asignado por canal.</p></div></div>
+        <div class="tl-row reveal"><div class="tl-dot"></div><div class="tl-content"><h3>Negociación</h3><p>Activamos nuestra red de alianzas para conseguir las mejores condiciones de espacio e inversión.</p></div></div>
+        <div class="tl-row reveal"><div class="tl-dot"></div><div class="tl-content"><h3>Implementación</h3><p>Ejecutamos la campaña con seguimiento operativo sobre cada espacio contratado.</p></div></div>
+        <div class="tl-row reveal"><div class="tl-dot"></div><div class="tl-content"><h3>Optimización</h3><p>Ajustamos en tiempo real según performance, sin esperar al cierre de campaña.</p></div></div>
+        <div class="tl-row reveal"><div class="tl-dot"></div><div class="tl-content"><h3>Resultados</h3><p>Medimos alcance, eficiencia de inversión y retorno frente al objetivo planteado al inicio.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CLIENTES -->
+  <section class="clientes" id="clientes">
+    <div class="wrap">
+      <div class="eyebrow reveal">Casos de confianza</div>
+      <h2 class="big reveal" style="margin-top:1rem; margin-bottom:2.5rem;">Ellos eligieron <em>confiar en nosotros.</em></h2>
+      <div class="logos reveal">
+        <div class="logo-cell">Gobierno de la Ciudad de Buenos Aires</div>
+        <div class="logo-cell">YPF</div>
+        <div class="logo-cell">Día</div>
+        <div class="logo-cell">Cabrales</div>
+        <div class="logo-cell">Carat</div>
+        <div class="logo-cell">C5N</div>
+        <div class="logo-cell">Producciones Integradas</div>
+        <div class="logo-cell">Caja Popular de Ahorros</div>
+        <div class="logo-cell">Vacunar</div>
+        <div class="logo-cell">Big Bang News / Quinta Columna</div>
+        <div class="logo-cell">Santiago del Estero</div>
+        <div class="logo-cell">La Maña S.R.L.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESULTADOS -->
+  <section class="resultados" id="resultados">
+    <div class="wrap">
+      <div class="eyebrow reveal">Resultados</div>
+      <h2 class="big reveal" style="margin-top:1rem; margin-bottom:2.5rem;">Números que <em>respaldan la estrategia.</em></h2>
+      <div class="stats reveal reveal-stagger">
+        <div class="stat" style="--i:0"><div class="num">+100</div><div class="label">Campañas gestionadas</div><div class="placeholder-flag">Dato a confirmar por MAGARI</div></div>
+        <div class="stat" style="--i:1"><div class="num">+20</div><div class="label">Marcas y organismos</div><div class="placeholder-flag">Dato a confirmar por MAGARI</div></div>
+        <div class="stat" style="--i:2"><div class="num">+15</div><div class="label">Años de trayectoria</div><div class="placeholder-flag">Dato a confirmar por MAGARI</div></div>
+        <div class="stat" style="--i:3"><div class="num">95%</div><div class="label">Retención de clientes</div><div class="placeholder-flag">Dato a confirmar por MAGARI</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FRASES -->
+  <section class="frases" id="frases">
+    <div class="wrap">
+      <div class="eyebrow reveal" style="color:var(--rosa);">Filosofía de trabajo</div>
+      <div style="margin-top:2.5rem;">
+        <div class="frase reveal"><p>La estrategia correcta vale más que el mayor presupuesto.</p><span>Sobre planificación</span></div>
+        <div class="frase reveal"><p>Los medios cambian. La comunicación inteligente permanece.</p><span>Sobre vigencia</span></div>
+        <div class="frase reveal"><p>La planificación convierte inversión en crecimiento.</p><span>Sobre resultados</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA FINAL -->
+  <section class="cta-final" id="contacto">
+    <div class="wrap">
+      <div class="eyebrow reveal">Empecemos</div>
+      <h2 class="reveal" style="margin-top:1.2rem;">Hablemos de tu <em>próxima campaña.</em></h2>
+      <div class="cta-final-row reveal">
+        <a href="mailto:magari.comunicacion.sr@gmail.com" class="btn-huge">Agendar reunión</a>
+        <p style="font-weight:300; max-width:32ch; font-size:0.95rem; color:#5a534a;">Respondemos por email o WhatsApp dentro de las 24 horas hábiles.</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-logo">MAGARI</div>
+      <div class="foot-cols">
+        <div class="foot-col">
+          <h5>Contacto</h5>
+          <a href="mailto:magari.comunicacion.sr@gmail.com">magari.comunicacion.sr@gmail.com</a>
+          <a href="https://wa.me/541144181175">+54 11 4418-1175 — Karina</a>
+          <a href="https://wa.me/543855957469">+54 3855 95-7469 — Ximena</a>
+        </div>
+        <div class="foot-col">
+          <h5>Agencia</h5>
+          <a href="#quienes">Quiénes somos</a>
+          <a href="#servicios">Servicios</a>
+          <a href="#clientes">Clientes</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <p>© 2026 MAGARI — Agencia de publicidad y comunicación.</p>
+      <p>Comercialización de espacios publicitarios · Planificación de medios</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const els = document.querySelectorAll('.reveal');
+  const io = new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{
+      if(e.isIntersecting){
+        e.target.classList.add('in');
+        io.unobserve(e.target);
+      }
+    });
+  },{threshold:0.15, rootMargin:'0px 0px -8% 0px'});
+  els.forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
